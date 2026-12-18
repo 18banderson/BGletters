@@ -1,7 +1,6 @@
 field,display_name,btn,hidden,sort_name,facet_name
 date,Date,,,Date sent
 description,,,true,
-creator,,,
 subject,,true,, Sender
 location,,true,,,Location Depicted
 identifier,,,true,
