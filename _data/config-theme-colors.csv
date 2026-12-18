@@ -1,6 +1,6 @@
 color_class,color
-primary, #84bbe1
-secondary,
+primary, 
+secondary,#84bbe1
 success,
 info,
 warning,
