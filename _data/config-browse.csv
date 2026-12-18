@@ -1,4 +1,4 @@
-field,display_name,btn,hidden,,facet_name
+field,display_name,btn,hidden,sort_name,facet_name
 date,Date,,,Date sent
 description,,,true,
 creator,Creator,,,
