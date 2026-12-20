@@ -9,7 +9,7 @@ about-featured-image: https://f005.backblazeb2.com/file/BGLetters/newblue5.png
 # set background-position for featured image, "center", "top", "bottom"
 position: center
 # major heading to display over featured image
-heading: About the Collection
+heading: About Betty Gray's Letters
 # paragraph text below heading in featured image
 sub-heading: 
 # additional padding added to the feature to increase size. Give value in em or px, e.g. "5em".
