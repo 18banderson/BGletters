@@ -6,3 +6,4 @@ permalink: /timeline.html
 ---
 
 ## Browse the Timeline
+Hover over a letter to see its sender and date sent
