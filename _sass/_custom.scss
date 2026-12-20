@@ -25,6 +25,10 @@
     padding-right: 15% !important;
 }
 
+#about-title-box {
+    transform: translateY(-0.5rem);
+}
+
 @media screen and (max-width: 576px) {
     .about-title {
         padding-right: 1rem !important;

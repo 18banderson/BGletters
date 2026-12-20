@@ -18,11 +18,11 @@ padding: 6em
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-## About Betty Gray's Letter
+## About Betty Gray's Letters
 
 This digital collection features letters sent and received by Betty Gray Brown from 1947-1961. It is built using [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv).
 
-CollectionBuilder-CSV is a "Stand Alone" template for creating digital collection and exhibit websites using Jekyll, given:
+This project started in March of 2026 and was finished in December 2026. It consisted
 
 - a CSV of collection metadata
 - a folder of images, PDFs, audio, or video files
