@@ -22,10 +22,14 @@ padding: 6em
 
 This digital collection features letters sent and received by Betty Gray Brown from 1947-1961. It is built using [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv).
 
-This project started in March of 2026 and was finished in December 2026. It consisted
+This project started in March of 2026 and was finished in December 2026. It consisted of the following steps in order:
 
-- a CSV of collection metadata
-- a folder of images, PDFs, audio, or video files
+- Scanning the letters
+- Parsing the data in Google Sheets
+- Formatting the data for it to be readable by CollectionBuilder
+- Identifying the sender for each letter
+- Individually editing each (5,000+) page
+- 
 
 Driven by your collection metadata, the template generates engaging visualizations to browse and explore your objects.
 The resulting static site can be hosted on any basic web server.
