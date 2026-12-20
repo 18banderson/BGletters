@@ -60,6 +60,7 @@
             </a>{% endif %}
             <h1 class="display-2">{{ page.banner-heading | default: site.title }}</h1>
             {% if page.banner-sub-heading != false and page.banner-sub-heading or site.tagline %}<p class="mb-0">{{ page.banner-sub-heading | default: site.tagline }}</p>{% endif %}
+            {% if page.banner-second-line %}<p class="mb-0">{{ page.banner-second-line }}</p>{% endif %}
         </div>
     </div>
     {% if jumboLink != '' %}
