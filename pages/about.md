@@ -20,7 +20,12 @@ padding: 6em
 
 ## About Betty Gray's Letters
 
-This digital collection features letters sent and received by my wonderful grandmother, Betty Gray Brown from 1947-1961. My goal for the project is to make the letters more accessible to her. Through this digital database, she can use search terms, filters, locations, or dates to find whichever letter she wants quickly and easily.
+This digital collection preserves letters sent and received by my wonderful grandmother, Betty Gray Brown, from 1947–1961. The volume of correspondence and number of senders reflect the many lives she has touched, and continues to touch every day.
+
+My goal for the project is to make the letters more accessible to her. Through this digital database, she can use search terms, filters, locations, or dates to find whichever letter she wants quickly and easily.
+
+{% include feature/image.html objectid="https://f005.backblazeb2.com/file/BGLetters/miscellaneous-p26.jpg" width="75" %} 
+
 
 ## Methods
 
@@ -34,12 +39,7 @@ This project duration was from March - December of 2026. The project's basic ste
 - Individually editing each page (5,000+!) 
 - Alphabetically organizing each physical letter for easier retrieval
 
-This database was built using [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv). The files are hosted for free on [BackBlaze](https://www.backblaze.com). The original heavy scans are not hosted due to hosted storage constraints. 
+This database was built using [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv) and [GitHub](https://github.com). The files are hosted for free on [BackBlaze](https://www.backblaze.com). The original .tiff scans are stored locally due to storage constraints. 
 
 [CollectionBuilder](https://github.com/CollectionBuilder/) is an set of open source tools for creating digital collection and exhibit websites that are driven by metadata and powered by modern static web technology.
 See [CB Docs](https://collectionbuilder.github.io/cb-docs/) for detailed information.
-
-{% include feature/image.html objectid="https://f005.backblazeb2.com/file/BGLetters/miscellaneous-p26.jpg" width="75" %} 
-
-<!-- IMPORTANT!!! DELETE this comment and the include below when you are finished editing this page for your collection. The include below introduces about page features. They will show up on your collection's about page until you delete it.  -->
-{% include cb/about_the_about.md %} 
