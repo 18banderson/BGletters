@@ -27,8 +27,8 @@ This project started in March of 2026 and was finished in December 2026. It cons
 - Scanning the letters
 - Parsing the data in Google Sheets
 - Formatting the data for it to be readable by CollectionBuilder
-- Identifying the sender for each letter
-- Individually editing each (5,000+) page
+- Identifying the sender for each letter, often via handwriting analysis
+- Individually editing each page (5,000+!) 
 - 
 
 Driven by your collection metadata, the template generates engaging visualizations to browse and explore your objects.
