@@ -35,7 +35,7 @@
         {% for t in types %}
         {%- assign count = templates | where_exp: 'item', 'item contains t' | size -%}
         {% if count > 0 %}
-        <a class="text-dark" href="{{ '/browse.html' | relative_url }}#display_template:{{ t }}">{{ count }} {% if t == "compound_object" %}Bonus Files{% elsif t == "multiple" %}Letters{% else %}{{ t | upcase | replace: "_", " " }}{% endif %}
+        <a class="text-dark" href="{{ '/browse.html' | relative_url }}#display_template:{{ t }}">{% if count > 999 %}{{ count | divided_by: 1000 }},{{ count | modulo: 1000 }}{% else %}{{ count }}{% endif %} {% if t == "compound_object" %}Bonus Files{% elsif t == "multiple" %}Letters{% else %}{{ t | upcase | replace: "_", " " }}{% endif %}
         {% include helpers/get-icon-svg.html type="hidden" template=t %}</a><br>
         {%- endif -%}
         {%- endfor -%}
