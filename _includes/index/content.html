@@ -25,6 +25,9 @@
 {% endif %}
 {%- assign templates = items | map: object_field -%}
 {%- assign types = templates | uniq | compact | sort -%}
+{%- assign ordered_types = "multiple compound_object" | split: " " -%}
+{%- assign remaining_types = types | where_exp: 'item', 'item != "multiple" and item != "compound_object"' -%}
+{%- assign types = ordered_types | concat: remaining_types -%}
 <div class="card mb-3" >
     <div class="card-body">
         <{{ include.heading_level | default: 'h2' | strip }} class="card-title h5">Content</{{ include.heading_level | default: 'h2' | strip }}>
