@@ -20,7 +20,7 @@ padding: 6em
 
 ## About Betty Gray's Letters
 
-This digital collection features letters sent and received by Betty Gray Brown from 1947-1961. My goal for the project is to make my grandmother's letters more accessible to her. By making a digital database of her letters available to her, she can use search terms, filters, locations, and dates to find whichever letter she wants quickly and easily.
+This digital collection features letters sent and received by my wonderful grandmother, Betty Gray Brown from 1947-1961. My goal for the project is to make the letters more accessible to her. Through this digital database, she can use search terms, filters, locations, or dates to find whichever letter she wants quickly and easily.
 
 ## Methods
 
