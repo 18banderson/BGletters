@@ -24,7 +24,7 @@ This digital collection preserves letters sent and received by my wonderful gran
 
 My goal for the project is to make the letters more accessible to her. Through this digital database, she can use search terms, filters, locations, or dates to find whichever letter she wants quickly and easily.
 
-{% include feature/image.html objectid="https://f005.backblazeb2.com/file/BGLetters/miscellaneous-p26.jpg" width="75" %} 
+{% include feature/image.html objectid="https://f005.backblazeb2.com/file/BGLetters/miscellaneous-p26.jpg" width="75" caption="Brown Works for Disabled Children's Rights — Chris Jalovec, The Ridgefield Press, November 12, 1992" %} 
 
 
 ## Methods
