@@ -20,6 +20,16 @@
     font-family: Optima, "Optima Extra Black", "Palatino Linotype", serif;
 }
 
+.about-title {
+    padding-right: 15% !important;
+}
+
+@media screen and (max-width: 576px) {
+    .about-title {
+        padding-right: 1rem !important;
+    }
+}
+
 .tagcloud0 { font-size: 0.61em; }
 .tagcloud1 { font-size: 0.79em; }
 .tagcloud2 { font-size: 1.21em; }
