@@ -20,7 +20,9 @@ padding: 6em
 
 ## About Betty Gray's Letters
 
-This digital collection features letters sent and received by Betty Gray Brown from 1947-1961. My goal for the project is to make 
+This digital collection features letters sent and received by Betty Gray Brown from 1947-1961. My goal for the project is to make my grandmother's letters more accessible to her. By making a digital database of her letters available to her, she can use search terms, filters, locations, and dates to find whichever letter she wants quickly and easily.
+
+## Methods
 
 This project duration was from March - December of 2026. It is built using [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv). The project's basic steps of progression were:
 
@@ -31,8 +33,7 @@ This project duration was from March - December of 2026. It is built using [Coll
 - Individually editing each page (5,000+!) 
 - 
 
-Driven by your collection metadata, the template generates engaging visualizations to browse and explore your objects.
-The resulting static site can be hosted on any basic web server.
+The files are hosted on [BackBlaze] (https://secure.backblaze.com/b2_buckets.htm). The original heavy scans 
 
 [CollectionBuilder](https://github.com/CollectionBuilder/) is an set of open source tools for creating digital collection and exhibit websites that are driven by metadata and powered by modern static web technology.
 See [CB Docs](https://collectionbuilder.github.io/cb-docs/) for detailed information.
