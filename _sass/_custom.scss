@@ -26,8 +26,12 @@
     padding-right: 15% !important;
 }
 
+.about-title h2 {
+    font-size: 2.5rem;
+}
+
 #about-title-box {
-    transform: translateY(-0.75rem);
+    transform: translateY(-1rem);
 }
 
 @media screen and (max-width: 576px) {
