@@ -24,21 +24,22 @@ This digital collection features letters sent and received by my wonderful grand
 
 ## Methods
 
-This project duration was from March - December of 2026. It is built using [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv). The project's basic steps of progression were:
+This project duration was from March - December of 2026. The project's basic steps of progression were:
 
 - Scanning the letters
 - Parsing the data in Google Sheets
+- Research into sustainable/lasting building methods for static sites without AI and free image hosting
 - Formatting the data for it to be readable by CollectionBuilder
 - Identifying the sender for each letter, often via handwriting analysis
 - Individually editing each page (5,000+!) 
-- 
+- Alphabetically organizing each physical letter for easier retrieval
 
-The files are hosted on [BackBlaze](https://www.backblaze.com). The original heavy scans are not hosted due to hosted storage constraints. 
+This database was built using [CollectionBuilder-CSV](https://github.com/CollectionBuilder/collectionbuilder-csv). The files are hosted for free on [BackBlaze](https://www.backblaze.com). The original heavy scans are not hosted due to hosted storage constraints. 
 
 [CollectionBuilder](https://github.com/CollectionBuilder/) is an set of open source tools for creating digital collection and exhibit websites that are driven by metadata and powered by modern static web technology.
 See [CB Docs](https://collectionbuilder.github.io/cb-docs/) for detailed information.
 
-{% include feature/image.html objectid="demo_001" width="75" %} 
+{% include feature/image.html objectid="https://f005.backblazeb2.com/file/BGLetters/miscellaneous-p26.jpg" width="75" %} 
 
 <!-- IMPORTANT!!! DELETE this comment and the include below when you are finished editing this page for your collection. The include below introduces about page features. They will show up on your collection's about page until you delete it.  -->
 {% include cb/about_the_about.md %} 
