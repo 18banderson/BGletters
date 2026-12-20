@@ -20,9 +20,11 @@ padding: 6em
 
 ## About Betty Gray's Letters
 
-This digital collection preserves letters sent and received by my wonderful grandmother, Betty Gray Brown, from 1947–1961. The volume of correspondence and number of senders reflect the many lives she has touched, and continues to touch every day.
+This digital collection features letters sent and received by my wonderful grandmother, Betty Gray Brown, from 1947–1961. The volume of correspondence and number of senders reflect the many lives she has touched, and continues to touch every day.
 
-My goal for the project is to make the letters more accessible to her. Through this digital database, she can use search terms, filters, locations, or dates to find whichever letter she wants quickly and easily.
+My goal for the project is to make the letters more accessible to her. Through this digital database, she can use search terms, filters, locations, or dates to rediscover whichever letter she wants to, quickly and easily.
+
+- Brett Anderson
 
 {% include feature/image.html objectid="https://f005.backblazeb2.com/file/BGLetters/miscellaneous-p26.jpg" width="75" caption="Brown Works for Disabled Children's Rights — Chris Jalovec, The Ridgefield Press, November 12, 1992" %} 
 
@@ -33,7 +35,7 @@ This project duration was from March - December of 2026. The project's basic ste
 
 - Scanning the letters
 - Parsing the data in Google Sheets
-- Research into sustainable/lasting building methods for static sites without AI and free image hosting
+- Research into sustainable/lasting building methods for static sites without AI 
 - Formatting the data for it to be readable by CollectionBuilder
 - Identifying the sender for each letter, often via handwriting analysis
 - Individually editing each page (5,000+!) 
