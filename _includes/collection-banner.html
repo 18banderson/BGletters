@@ -58,9 +58,9 @@
             <a class="d-none d-md-block" href="{{ site.organization-link }}">
                 <img id="home-banner-logo" src="{{ site.organization-logo-nav | relative_url }}" alt="{{ site.organization-name | escape }} home" >
             </a>{% endif %}
-            <h1 class="display-2">{{ page.banner-heading | default: site.title }}</h1>
-            {% if page.banner-sub-heading != false and page.banner-sub-heading or site.tagline %}<p class="mb-0 fs-4 text-decoration-underline">{{ page.banner-sub-heading | default: site.tagline }}</p>{% endif %}
-            {% if page.banner-second-line %}<p class="mb-0 fs-4 text-decoration-underline">{{ page.banner-second-line }}</p>{% endif %}
+            <h1 class="display-2 text-decoration-underline">{{ page.banner-heading | default: site.title }}</h1>
+            {% if page.banner-sub-heading != false and page.banner-sub-heading or site.tagline %}<p class="mb-0 fs-4">{{ page.banner-sub-heading | default: site.tagline }}</p>{% endif %}
+            {% if page.banner-second-line %}<p class="mb-0 fs-4">{{ page.banner-second-line }}</p>{% endif %}
         </div>
     </div>
     {% if jumboLink != '' %}
