@@ -23,7 +23,7 @@ title: Betty Gray's Letters
 tagline: A Digital Collection of Betty Gray Brown's Letters
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "1,379 of Betty Gray's letters sent between 1947 and 1961, digitally scanned."
+description: "1,380 of Betty Gray's letters sent between 1947 and 1961, digitally scanned."
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
 keywords: betty gray; letters
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
@@ -54,7 +54,7 @@ organization-name: "Center for Digital Inquiry and Learning (CDIL)"
 organization-link: https://cdil.lib.uidaho.edu/
 # Add logo image links if you would like them to appear in banner and footer. Delete or leave blank to remove logos.
 organization-logo-banner:
-organization-logo-nav: https://f005.backblazeb2.com/file/BGLetters/7ccb010d8fddc4bcd84587ef3c34d100.jpg
+organization-logo-nav: https://www.lib.uidaho.edu/collectionbuilder/cdil-white.png
 
 ##########
 # ROBOTS EXCLUDE
